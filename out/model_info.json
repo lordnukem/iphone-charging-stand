@@ -1,0 +1,151 @@
+{
+ "model": "/home/lordnukem/photo-to-3d/models/iphone-charging-stand/build.py",
+ "quality": "preview",
+ "dims_m": {
+  "phone_length": 163.03,
+  "phone_width": 77.58,
+  "phone_thickness": 8.25,
+  "coil_from_top": 81.76,
+  "plateau_w": 45.22,
+  "plateau_l": 46.54,
+  "plateau_h": 2.05,
+  "lens_h": 4.28,
+  "lens_r": 8.9,
+  "charger_d": 93.0,
+  "charger_t": 6.0,
+  "plug_w": 10.5,
+  "plug_t": 6.5,
+  "plug_l": 20.0,
+  "cable_d": 3.5,
+  "case_back": 1.5,
+  "case_ring": 3.4,
+  "alpha": 65.0,
+  "ledge_height": 25.0,
+  "width": 106.0,
+  "slab": 15.0,
+  "foot_back": 95.0,
+  "foot_t": 5.0,
+  "cheek": 4.0,
+  "ledge_depth": 13.0,
+  "lip": 3.0,
+  "lip_height": 5.5,
+  "ledge_gap": 30.0,
+  "pocket_clear": 0.3,
+  "face_gap": 0.8,
+  "cam_clear": 1.0,
+  "slab_top": 150.0
+ },
+ "assumptions": [
+  "Charger size 93 mm across and 6 mm thick from a reseller's listing, not measured. Measure the diameter and the thickness (and the USB-C plug) before printing; the pocket follows DIMS charger_d and charger_t.",
+  "Phone sizes, camera bump and coil position from Apple's dimensional drawing; lens positions read off it.",
+  "Phone case at most 1.5 mm thick at the back with a camera ring up to 3.4 mm proud (Apple allows 2.1 mm).",
+  "The USB-C port is in the middle of the charger's edge and the cable is about 3.5 mm thick."
+ ],
+ "views": {
+  "front": [
+   0,
+   10,
+   50
+  ],
+  "three_quarter": [
+   -35,
+   22,
+   50
+  ],
+  "side": [
+   -90,
+   4,
+   50
+  ],
+  "back_three_quarter": [
+   145,
+   25,
+   50
+  ]
+ },
+ "size_cm": [
+  10.6,
+  15.45,
+  17.54
+ ],
+ "parts": {
+  "stand": {
+   "faces": 565,
+   "open_edges": 0,
+   "material": "stand_petg"
+  },
+  "charger": {
+   "faces": 130,
+   "open_edges": 0,
+   "material": "charger_alu"
+  },
+  "charger_top": {
+   "faces": 130,
+   "open_edges": 0,
+   "material": "charger_top"
+  },
+  "usb_plug": {
+   "faces": 150,
+   "open_edges": 0,
+   "material": "cable"
+  },
+  "cable": {
+   "faces": 1304,
+   "open_edges": 0,
+   "material": "cable"
+  },
+  "phone": {
+   "faces": 150,
+   "open_edges": 0,
+   "material": "phone_titanium"
+  },
+  "phone_screen": {
+   "faces": 150,
+   "open_edges": 0,
+   "material": "phone_screen"
+  },
+  "camera_plateau": {
+   "faces": 150,
+   "open_edges": 0,
+   "material": "phone_back"
+  },
+  "lens_0": {
+   "faces": 50,
+   "open_edges": 0,
+   "material": "lens"
+  },
+  "lens_1": {
+   "faces": 50,
+   "open_edges": 0,
+   "material": "lens"
+  },
+  "lens_2": {
+   "faces": 50,
+   "open_edges": 0,
+   "material": "lens"
+  }
+ },
+ "problems": [],
+ "build_seconds": 4.7,
+ "print_parts": {
+  "stand": {
+   "file": "/home/lordnukem/photo-to-3d/models/iphone-charging-stand/out/print/stand.stl",
+   "faces": 1012,
+   "open_edges": 0,
+   "shells": 1,
+   "volume_cm3": 285.89,
+   "size_mm": [
+    106.0,
+    109.5,
+    160.5
+   ]
+  }
+ },
+ "render_seconds": {},
+ "outputs": {
+  "glb": "/home/lordnukem/photo-to-3d/models/iphone-charging-stand/out/iphone-charging-stand.glb",
+  "obj": "/home/lordnukem/photo-to-3d/models/iphone-charging-stand/out/iphone-charging-stand.obj",
+  "blend": "/home/lordnukem/photo-to-3d/models/iphone-charging-stand/out/iphone-charging-stand.blend",
+  "renders": {}
+ }
+}
