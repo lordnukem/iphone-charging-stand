@@ -49,16 +49,18 @@ USB-C plug (still in the charger) should lie in the slot without forcing. If eit
 ## Ledge inserts (for the printed stand with the 50 mm gap)
 
 If your printed stand has the wider 50 mm gap between the ledges, two small inserts narrow it to 30 mm. Each insert is
-the ledge's own profile, 10 mm wide, and sits on the table in the gap against the end of its ledge. A 4 mm peg locks
-it into a hole in the ledge.
+the ledge's own profile, 10 mm wide. It sits on the table in the gap, with its back glued to the end face of its ledge.
+No drilling: the profile matches the ledge end, so the two faces line up, and the table and the stand's sloped face
+hold it in place while the glue sets.
 
-- **Files:** `inserts/out/print/ledge_insert.stl` (14.5 × 36.7 × 18 mm, one part, print two). It is already in print
-  orientation: its flat face goes on the bed, and the peg points up.
+- **Files:** `inserts/out/print/ledge_insert.stl` (14.5 × 36.7 × 10 mm, one part, print two). It is in print
+  orientation: its flat face goes on the bed.
 - **Print:** PETG, 0.20 mm layers, 3 walls, 15 % gyroid, no supports.
-- **Fit:** drill a 4.4 mm hole, 9 mm deep, into the inner end face of each ledge (the face that faces the gap). The
-  hole centre is 6 mm out from the stand's sloped front face and 7 mm below the ledge's top surface, measured
-  square to each. Push a peg in, glue it, and stand the insert in the gap with its back against the stand.
-- **Checked in the model:** the insert shares no volume with the stand, and its peg sits inside the ledge.
+- **Glue:** the back face is about 280 mm². Scuff both faces with sandpaper and clean them with isopropyl alcohol. Use a
+  two-part epoxy for a lasting bond. Cyanoacrylate (superglue) sets fast but is weaker on PETG.
+- **Fit:** dry-fit first, then glue. Stand the insert in the gap with its back on the ledge end and its bottom on the
+  table. Keep the ledge's top and the insert's top flush.
+- **Checked in the model:** the insert shares no volume with the stand, and it sits against the ledge end face.
 
 To rebuild: `~/.claude/skills/photo-to-3d/scripts/model3d build inserts --no-render`. `inserts/check_fit.py` checks an
 insert against a stand STL (it runs slowly, without the mesh libraries the venv lacks).
