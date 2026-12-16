@@ -43,7 +43,25 @@ USB-C plug (still in the charger) should lie in the slot without forcing. If eit
 - Coil centres line up 82 mm above the ledges. Phone back to charger at the coil: 3.4 mm, plus the case.
 - The camera bump clears the charger and the stand by at least 1 mm, bare or in a case.
 - The ledges are 13 mm deep: room for a phone in a case up to about 2 mm thick.
-- The gap between the ledges is 30 mm (was 50 mm; each ledge was widened 10 mm inwards).
+- The gap between the ledges is 30 mm (was 50 mm; each ledge is widened 10 mm inwards). Stands printed at 50 mm can
+  be fixed with the inserts below.
+
+## Ledge inserts (for the printed stand with the 50 mm gap)
+
+If your printed stand has the wider 50 mm gap between the ledges, two small inserts narrow it to 30 mm. Each insert is
+the ledge's own profile, 10 mm wide, and sits on the table in the gap against the end of its ledge. A 4 mm peg locks
+it into a hole in the ledge.
+
+- **Files:** `inserts/out/print/ledge_insert.stl` (14.5 × 36.7 × 18 mm, one part, print two). It is already in print
+  orientation: its flat face goes on the bed, and the peg points up.
+- **Print:** PETG, 0.20 mm layers, 3 walls, 15 % gyroid, no supports.
+- **Fit:** drill a 4.4 mm hole, 9 mm deep, into the inner end face of each ledge (the face that faces the gap). The
+  hole centre is 6 mm out from the stand's sloped front face and 7 mm below the ledge's top surface, measured
+  square to each. Push a peg in, glue it, and stand the insert in the gap with its back against the stand.
+- **Checked in the model:** the insert shares no volume with the stand, and its peg sits inside the ledge.
+
+To rebuild: `~/.claude/skills/photo-to-3d/scripts/model3d build inserts --no-render`. `inserts/check_fit.py` checks an
+insert against a stand STL (it runs slowly, without the mesh libraries the venv lacks).
 
 ## Rebuilding
 

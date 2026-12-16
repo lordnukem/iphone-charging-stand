@@ -7,3 +7,5 @@ out/*.log
 out/renders/
 out/details.*
 out/d_*.png
+inserts/out/*
+!inserts/out/print/
