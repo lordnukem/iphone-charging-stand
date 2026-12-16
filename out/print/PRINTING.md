@@ -3,7 +3,7 @@
 | file | size (mm) | what |
 |---|---|---|
 | `fit_test.stl` | 106 × 42 × 9 | the bottom of the charger pocket and the cable channel: print this first (about 20 min) |
-| `stand.stl` | 106 × 110 × 161 | the stand, one piece |
+| `stand.stl` | 106 × 109.5 × 160.5 | the stand, one piece |
 
 Both are millimetres, single watertight solids. Volumes are of solid parts; a slicer will use far less.
 
@@ -31,4 +31,4 @@ without forcing. If either is tight or loose, tell me the measurements and I'll 
 ## Fit (checked in the model)
 - Coil centres line up at 82 mm above the ledges. Phone back to charger at the coil: 3.4 mm, plus the case.
 - The camera bump clears the charger and the stand by at least 1 mm, bare or in a case.
-- Ledges 13 mm deep: room for the phone in a case up to about 2 mm thick.
+- Ledges 13 mm deep: room for the phone in a case up to about 2 mm thick. The gap between the ledges is 30 mm.
