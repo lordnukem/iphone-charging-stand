@@ -19,6 +19,8 @@ ALPHA = 65.0                      # face angle from the table, as in build.py
 H0 = 25.0                         # ledge floor above the table
 LEDGE_DEPTH, LEDGE_LIP, LIP_HEIGHT = 13.0, 3.0, 5.5
 INSERT_W = 10.0                   # widens each ledge 10 mm inwards
+VIEWS = {"three_quarter": (35, 25, 70), "front": (0, 8, 70), "back_three_quarter": (145, 25, 60)}   # azimuth, elevation, lens
+
 PEG_D, PEG_HOLE_D, PEG_L = 4.0, 4.4, 8.0
 
 A = math.radians(ALPHA)
